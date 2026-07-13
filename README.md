@@ -1,16 +1,73 @@
-# React + Vite
+# Jeton Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to the **Jeton Clone** repository! This is our first internship task, where we will collaborate to build a clone of [Jeton.com](https://jeton.com).
 
-Currently, two official plugins are available:
+This project will be  built using **React, Vite, and Tailwind CSS**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Getting Started
 
-## React Compiler
+Follow these steps to set up the project on your local machine.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 1. Clone the Repository
+Open your terminal and run the following command to clone the repository:
+```bash
+git clone https://github.com/Rajath-R-Prasad/jeton-clone.git
+```
 
-## Expanding the ESLint configuration
+### 2. Navigate to the Project Directory
+```bash
+cd jeton-clone
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 3. Install Dependencies
+Make sure you have Node.js installed. Then, run:
+```bash
+npm install
+```
+
+### 4. Run the Development Server
+Start the app locally to see it in action:
+```bash
+npm run dev
+```
+This will start the Vite development server. Open the URL provided in your terminal (usually `http://localhost:5173`) in your browser.
+
+---
+
+##  Branching Strategy & Workflow
+
+Since we are a team of 5-6 people working in the same repository, it's crucial to follow a proper Git workflow to avoid conflicts.
+
+### 1. Always Pull the Latest Changes
+Before creating a new branch or starting new work, make sure your `main` branch is up to date:
+```bash
+git checkout main
+git pull origin main
+```
+
+### 2. Create Your Own Branch
+Never work directly on the `main` branch. Create a new branch for the feature or bug you are working on. Use a descriptive name (e.g., `feature/navbar`, `fix/hero-section`):
+```bash
+git checkout -b feature/your-feature-name
+```
+
+### 3. Make Your Changes and Commit
+As you work, commit your changes with clear, descriptive messages:
+```bash
+git add .
+git commit -m "Add responsive navbar component"
+```
+
+### 4. Push Your Branch and Open a Pull Request (PR)
+When your feature is complete, push your branch to GitHub:
+```bash
+git push origin feature/your-feature-name
+```
+Then, go to the repository on GitHub and click **Compare & pull request** to create a PR. Have at least one team member review your code before merging it into `main`.
+
+---
+
+##  Tech Stack
+- **Framework:** React + Vite
+- **Styling:** Tailwind CSS
+
